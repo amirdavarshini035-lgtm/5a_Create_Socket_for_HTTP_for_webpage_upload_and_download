@@ -43,6 +43,7 @@ while True:
     c.close()
 ```
 #client.py
+```
 import socket
 s = socket.socket()
 s.connect(("localhost",8081))
