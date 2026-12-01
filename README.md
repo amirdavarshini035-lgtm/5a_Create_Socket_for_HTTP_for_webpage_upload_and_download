@@ -62,7 +62,7 @@ s.close()
 ```
 ## OUTPUT
 server.py:
-<img width="1907" height="1078" alt="Screenshot 2026-12-01 134625" src="https://github.com/user-attachments/assets/dad86c5c-ea58-44a6-aa20-2853a70971ca" />
+<img width="1907" height="1078" alt="Screenshot 2026-12-01 134625" src="https://github.com/user-attachments/assets/3b19b50e-ddc9-40d2-9d96-3c690844d98d" />
 
 client.py:
 <img width="1917" height="1076" alt="Screenshot 2026-12-01 134605" src="https://github.com/user-attachments/assets/f167f7e7-177c-46f2-8a67-7c86b0bc9614" />
